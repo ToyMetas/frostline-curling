@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FROSTLINE — Aurora Curling Club</title>
+<meta name="description" content="A complete curling game under the northern lights: draw, guard, take out, sweep the curl straight. Offline, keyboard and mouse.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header id="scorebar">
+    <div id="brand">
+      <div id="brand-name">FROSTLINE</div>
+      <div id="brand-sub">Aurora Curling Club</div>
+    </div>
+
+    <section class="team-card" id="card-ember" aria-label="Ember score">
+      <div class="team-line">
+        <span class="stone-dot ember-dot"></span>
+        <span class="team-name">Ember</span>
+        <span class="hammer" id="hammer-ember" title="Hammer: last stone of the end">🔨 HAMMER</span>
+      </div>
+      <div class="team-meta">
+        <span class="big-score" id="score-ember">0</span>
+        <span class="pips" id="pips-ember" aria-label="Ember stones remaining"></span>
+      </div>
+    </section>
+
+    <section id="match-state" aria-label="Match state">
+      <div id="end-label">END 1 OF 4</div>
+      <div id="counting-label">House empty</div>
+      <div id="end-scores" aria-label="Score by end"></div>
+    </section>
+
+    <section class="team-card" id="card-glacier" aria-label="Glacier score">
+      <div class="team-line">
+        <span class="stone-dot glacier-dot"></span>
+        <span class="team-name">Glacier</span>
+        <span class="hammer" id="hammer-glacier" title="Hammer: last stone of the end">🔨 HAMMER</span>
+      </div>
+      <div class="team-meta">
+        <span class="big-score" id="score-glacier">0</span>
+        <span class="pips" id="pips-glacier" aria-label="Glacier stones remaining"></span>
+      </div>
+    </section>
+  </header>
+
+  <div id="stage">
+    <canvas id="rink" width="1240" height="560" aria-label="Curling sheet seen from above"></canvas>
+  </div>
+
+  <footer id="controls">
+    <div id="callout">
+      <div id="message">Welcome to the sheet.</div>
+      <div id="commentary">Draw it in, guard it, take theirs out.</div>
+    </div>
+
+    <nav id="shot-calls" aria-label="Shot calls">
+      <button type="button" data-shot="draw" class="shot-btn selected"><b>1</b> Draw</button>
+      <button type="button" data-shot="guard" class="shot-btn"><b>2</b> Guard</button>
+      <button type="button" data-shot="takeout" class="shot-btn"><b>3</b> Takeout</button>
+      <button type="button" data-shot="freeze" class="shot-btn"><b>4</b> Freeze</button>
+      <button type="button" id="turn-btn" title="Flip the handle (Q / E)">↻ In-turn</button>
+    </nav>
+
+    <nav id="match-controls" aria-label="Match controls">
+      <label>Ends
+        <select id="ends-select">
+          <option value="2">2</option>
+          <option value="4" selected>4</option>
+          <option value="6">6</option>
+          <option value="8">8</option>
+        </select>
+      </label>
+      <label>Skip
+        <select id="difficulty-select">
+          <option value="friendly">Friendly</option>
+          <option value="club" selected>Club</option>
+          <option value="champion">Champion</option>
+        </select>
+      </label>
+      <button type="button" id="new-match-btn">New match</button>
+      <button type="button" id="help-btn">Help</button>
+      <button type="button" id="sound-btn">Sound on</button>
+    </nav>
+  </footer>
+
+  <p id="keys-line">
+    Mouse aims · hold mouse / Space for weight, release to deliver · brush ahead of the stone while it slides ·
+    Q/E turn · 1–4 shot calls · Z house zoom · M sound · H help · P pause · R new match
+  </p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
