@@ -1,7 +1,12 @@
 # FROSTLINE — Aurora Curling Club
 
+![make.fun bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)
+![live rank](https://make.fun/badge/best-curling-game-20261228-2125/ToyMetas/frostline-curling/rank.svg)
+![live reward](https://make.fun/badge/best-curling-game-20261228-2125/ToyMetas/frostline-curling/reward.svg)
+
 A complete curling game under the northern lights, built for make.fun's
-"Make the best curling game" bounty. You skip the Ember club against the
+[Make the best curling game](https://make.fun/bounty/best-curling-game-20261228-2125)
+bounty. You skip the Ember club against the
 Glacier CPU skip on a floodlit polar-night sheet, seen from directly above:
 the whole sheet, the house, both teams' stones, the brush trail, and the
 end, hammer and score are always on screen.
